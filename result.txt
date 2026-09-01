@@ -1,0 +1,5 @@
+Hybrid MPI-OpenMP Image Processing
+Image Size: 4000 x 4000
+MPI Processes: 2
+OpenMP Threads per Process: 4
+Execution Time: 0.197350 seconds
